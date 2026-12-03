@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-26": {
-   "hadith": "“Kişiyi ölürken üç şey uğurlar: Sevdikleri, malı ve yaptıkları. İlk ikisi geri döner ve o yaptıkları ile baş başa kalır.”",
-   "hadithSource": "(Buharî, “Rikak”, 42; Müslim, “Zühd”, 5)",
-   "pray": "“…Allahım! Nefsime takvasını (günahlardan sakınma duygusu) ver ve onu (her türlü günahtan) temizle, Sen temizleyenlerin en hayırlısısın. Onun koruyucusu ve efendisi de sensin...”",
-   "praySource": "(Müslim, \"Dua\", 73)",
-   "verse": "\"İman edip salih amel işleyenlere gelince, onlar için, yapmakta olduklarına karşılık bir mükafat olarak Me'vâ cennetleri vardır. \"",
-   "verseSource": "(Secde, 32/19)"
-  },
   "2026-11-27": {
    "hadith": "“Kul, bir günah işlediği zaman kalbinde siyah bir leke oluşur. Günahı bırakıp tövbe ederse kalbi arınır”",
    "hadithSource": "(Müslim, “İman”, 231)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Ailene namazı emret ve kendin de ona devam et. Senden rızık istemiyoruz. Sana da biz rızık veriyoruz. Güzel sonuç Allah'a karşı gelmekten sakınanlarındır.\"",
    "verseSource": "(Tâ-Hâ, 20/132)"
+  },
+  "2026-12-03": {
+   "hadith": "“Müminin işi tuhaftır, her işi hayırdır. Bu, yalnız mümine özgü bir şeydir. Sevindirici bir işle karşılaşsa şükreder, o iş kendisi hakkında hayırlı olur.\nÜzücü bir işle karşılaşsa sabreder, kendisi için hayırlı olur.”",
+   "hadithSource": "(Müslim, “Zühd”, 64)",
+   "pray": "\"Kur’an’ı; kalplerimizin gıdası, ruhlarımızın şifası, kabirlerimizin ziyası, maddî ve manevî dertlerimizin devası eyle Allah’ım.",
+   "praySource": "",
+   "verse": "\"Ey iman edenler! Kendinizi ve ailenizi, yakıtı insanlar ve taşlar olan ateşten koruyun…\"",
+   "verseSource": "(Tahrim, 66/6)"
   }
  }
 }
