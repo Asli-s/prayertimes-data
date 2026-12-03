@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-27": {
-   "hadith": "“Kul, bir günah işlediği zaman kalbinde siyah bir leke oluşur. Günahı bırakıp tövbe ederse kalbi arınır”",
-   "hadithSource": "(Müslim, “İman”, 231)",
-   "pray": "\"Bir vücudun uzuvları gibi olabilmeyi, kardeşlerimizin acısını da sevincini de yüreğimizde hissedebilmeyi nasip eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Ölçüyü tam yapın. Eksik verenlerden olmayın.\" \"Doğru terazi ile tartın.\" \"İnsanların mallarını ve haklarını eksiltmeyin. Yeryüzünde bozgunculuk yaparak karışıklık çıkarmayın.\"",
-   "verseSource": "(Şu'arâ, 26/181-183)"
-  },
   "2026-11-28": {
    "hadith": "“Kulun Rabbine en yakın olduğu (an) secde hâlidir.Öyleyse (secdede iken) çokça dua ediniz.”",
    "hadithSource": "(Müslim, \"Salât\", 215)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Ey iman edenler! Kendinizi ve ailenizi, yakıtı insanlar ve taşlar olan ateşten koruyun…\"",
    "verseSource": "(Tahrim, 66/6)"
+  },
+  "2026-12-04": {
+   "hadith": "“Münafığın alâmeti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder.”",
+   "hadithSource": "(Buhârî,\" İman\", 24; Müslim, \"İman\", 25.)",
+   "pray": "\"İçimizdeki bencilliği, öfkeyi, kibri, gururu, nefreti, ihtirası, hasedi, fitne ve fesadı gönül dünyamızdan atmayı bizlere lütfeyle Allah’ım.\"",
+   "praySource": "",
+   "verse": "\"Ebû Leheb’in elleri kurusun! Kurudu zaten.Ona ne malı fayda verdi ne de kazandığı başka şeyler. O, alev alev yanan ateşe atılacak! Dedikodu yapıp söz taşıyan karısı da. Boynunda da ipten bükülmüş bir halat bulunacak.\"",
+   "verseSource": "(Tebbet, 111/1-5)"
   }
  }
 }
