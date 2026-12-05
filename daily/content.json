@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-11-29": {
-   "hadith": "“Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.”",
-   "hadithSource": "(Tirmizî, “Birr ”, 15)",
-   "pray": "\"Bizleri, insanlığın barış ve huzuru için hayrın anahtarı şerrin kilidi olanlardan eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Gökleri, yeri ve bu ikisi içinde yaydığı canlıları yaratması, O'nun varlığının delillerindendir. O, dilediği zaman, onları bir araya getirmeye de gücü yetendir.\"",
-   "verseSource": "(Şu'arâ, 42/29)"
-  },
   "2026-11-30": {
    "hadith": "“Lezzetleri yok eden ölümü çokça anın”",
    "hadithSource": "(Tirmizî, Zühd, 4)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "“Mallarınız ve çocuklarınız ancak birer imtihandır; Allah katında ise büyük bir mükafat vardır.”",
    "verseSource": "(Tegâbûn, 64/15)"
+  },
+  "2026-12-06": {
+   "hadith": "“Müslüman olan, kendisine yeteri kadar rızık verilen, Allah’ın kendisine verdiği nimete kanâat eden kimse şüphesiz kurtuluşa ermiştir.”",
+   "hadithSource": "(Müslim, \"Zekât\", 125; Tirmizî,\" Zühd\",35; İbni Mâce, \"Zühd\", 9).",
+   "pray": "\"Bizlere hayırlı işler, helâl ve bereketli kazançlar nasip eyle Allah'ım.\"",
+   "praySource": "",
+   "verse": "\"Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.\"",
+   "verseSource": "(Tegâbün, 64/11)"
   }
  }
 }
