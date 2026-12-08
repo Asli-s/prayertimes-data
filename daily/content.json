@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-01": {
-   "hadith": "“Muhakkak ki Allah nezaketle muamele eder, nezaket ve ağırbaşlılığı sever, şiddet ve kabalık karşılığında vermediğini nezaket ve ağırbaşlılık karşılığında verir.”",
-   "hadithSource": "(Ebu Davud, “Edeb”, 10)",
-   "pray": "\"Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Başınıza her ne musibet gelirse kendi yaptıklarınız yüzündendir. O, yine de çoğunu affeder.\"",
-   "verseSource": "(Şûra, 42/30)"
-  },
   "2026-12-02": {
    "hadith": "“Mü’min ülfet eden (insanlarla iyi geçinen) kişidir. İnsanlarla iyi geçinmeyen ve kendisi ile geçinilmeyen kişide hayır yoktur.”",
    "hadithSource": "(Ahmed b. Hanbel, II, 4, 5, 335)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.\"",
    "verseSource": "(Tegâbün, 64/12)"
+  },
+  "2026-12-08": {
+   "hadith": "“Müslüman, dilinden ve elinden insanların selâmette olduğu kişidir. Mümin ise insanların canları ve malları konusunda (kendilerine zarar vermeyeceğinden) emin oldukları kişidir.”",
+   "hadithSource": "(Nesâî, \"Îmân ve şerâiuh\", 8)",
+   "pray": "\"Bizlere; Allaha ve Peygambere itaat eden, ana ve babasına hürmet eden, insanlığa hizmet eden hayırlı evlatlar ve nesiller bahşeyle Allah'ım.\"",
+   "praySource": "",
+   "verse": "\"Allah, kendisinden başka hiçbir ilah bulunmayandır. Mü'minler yalnız Allah'a tevekkül etsinler.\"",
+   "verseSource": "(Tegâbün, 64/13)"
   }
  }
 }
