@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-02": {
-   "hadith": "“Mü’min ülfet eden (insanlarla iyi geçinen) kişidir. İnsanlarla iyi geçinmeyen ve kendisi ile geçinilmeyen kişide hayır yoktur.”",
-   "hadithSource": "(Ahmed b. Hanbel, II, 4, 5, 335)",
-   "pray": "\"Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Ailene namazı emret ve kendin de ona devam et. Senden rızık istemiyoruz. Sana da biz rızık veriyoruz. Güzel sonuç Allah'a karşı gelmekten sakınanlarındır.\"",
-   "verseSource": "(Tâ-Hâ, 20/132)"
-  },
   "2026-12-03": {
    "hadith": "“Müminin işi tuhaftır, her işi hayırdır. Bu, yalnız mümine özgü bir şeydir. Sevindirici bir işle karşılaşsa şükreder, o iş kendisi hakkında hayırlı olur.\nÜzücü bir işle karşılaşsa sabreder, kendisi için hayırlı olur.”",
    "hadithSource": "(Müslim, “Zühd”, 64)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Allah, kendisinden başka hiçbir ilah bulunmayandır. Mü'minler yalnız Allah'a tevekkül etsinler.\"",
    "verseSource": "(Tegâbün, 64/13)"
+  },
+  "2026-12-09": {
+   "hadith": "“Müslüman, Müslüman’ın kardeşidir, ona hainlik yapmaz, ona yalan söylemez, onu yüzüstü bırakmaz….\"",
+   "hadithSource": "(Tirmizî, \"Birr\", 18)",
+   "pray": "\"Yavrularımıza, hayırlı kısmetler, başarı, huzur, bereket ve sağlık içinde bir ömür lütfeyle! Onları her türlü kötülüklerden ve zararlı alışkanlıklardan muhafaza eyle Allah'ım.\"",
+   "praySource": "",
+   "verse": "\"Gücünüz yettiği kadar Allah'a karşı gelmekten sakının. Dinleyin, itaat edin, kendi iyiliğiniz için harcayın. Kim nefsinin cimriliğinden korunursa işte onlar kurtuluşa erenlerin ta kendileridir.\"",
+   "verseSource": "(Tegâbün, 64/16)"
   }
  }
 }
