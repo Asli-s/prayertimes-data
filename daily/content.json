@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-03": {
-   "hadith": "“Müminin işi tuhaftır, her işi hayırdır. Bu, yalnız mümine özgü bir şeydir. Sevindirici bir işle karşılaşsa şükreder, o iş kendisi hakkında hayırlı olur.\nÜzücü bir işle karşılaşsa sabreder, kendisi için hayırlı olur.”",
-   "hadithSource": "(Müslim, “Zühd”, 64)",
-   "pray": "\"Kur’an’ı; kalplerimizin gıdası, ruhlarımızın şifası, kabirlerimizin ziyası, maddî ve manevî dertlerimizin devası eyle Allah’ım.",
-   "praySource": "",
-   "verse": "\"Ey iman edenler! Kendinizi ve ailenizi, yakıtı insanlar ve taşlar olan ateşten koruyun…\"",
-   "verseSource": "(Tahrim, 66/6)"
-  },
   "2026-12-04": {
    "hadith": "“Münafığın alâmeti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder.”",
    "hadithSource": "(Buhârî,\" İman\", 24; Müslim, \"İman\", 25.)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Gücünüz yettiği kadar Allah'a karşı gelmekten sakının. Dinleyin, itaat edin, kendi iyiliğiniz için harcayın. Kim nefsinin cimriliğinden korunursa işte onlar kurtuluşa erenlerin ta kendileridir.\"",
    "verseSource": "(Tegâbün, 64/16)"
+  },
+  "2026-12-10": {
+   "hadith": "“Müslüman, Müslümanın kardeşidir. Kusurunu açıkça söylemeden, bir Müslümanın diğerine herhangi bir ayıplı malı satması helâl değildir.”",
+   "hadithSource": "(İbn Mâce, \"Ticâret\", 45)",
+   "pray": "\"Yetimleri, öksüzleri, garipleri, kimsesizleri mahzun ve boynu bükük bırakma. Allah'ım\".",
+   "praySource": "",
+   "verse": "\"Ey iman edenler! Allah'tan korkun ve doğrularla beraber olun.\"",
+   "verseSource": "(Tevbe, 9/119)"
   }
  }
 }
