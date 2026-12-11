@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-04": {
-   "hadith": "“Münafığın alâmeti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder.”",
-   "hadithSource": "(Buhârî,\" İman\", 24; Müslim, \"İman\", 25.)",
-   "pray": "\"İçimizdeki bencilliği, öfkeyi, kibri, gururu, nefreti, ihtirası, hasedi, fitne ve fesadı gönül dünyamızdan atmayı bizlere lütfeyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Ebû Leheb’in elleri kurusun! Kurudu zaten.Ona ne malı fayda verdi ne de kazandığı başka şeyler. O, alev alev yanan ateşe atılacak! Dedikodu yapıp söz taşıyan karısı da. Boynunda da ipten bükülmüş bir halat bulunacak.\"",
-   "verseSource": "(Tebbet, 111/1-5)"
-  },
   "2026-12-05": {
    "hadith": "“Müslüman dilinden ve elinden Müslümanların emin olduğu kimsedir. Muhacir de Allah’ın yasakladığı şeylerden kaçınan kimsedir.”",
    "hadithSource": "(Buhari, “İman”, 4, 5; Müslim, “İman”, 64)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Ey iman edenler! Allah'tan korkun ve doğrularla beraber olun.\"",
    "verseSource": "(Tevbe, 9/119)"
+  },
+  "2026-12-11": {
+   "hadith": "“Nasıl yaşarsanız öyle ölürsünüz. Nasıl ölürseniz öyle dirilirsiniz!”",
+   "hadithSource": "(Müslim, “Cennet”, 83-84)",
+   "pray": "\"Bizi sen sevgisiz,susuz,havasız; Ve vatansız bırakma Allah'ım! \nMüslümanlıkla yoğrulan yurdu, Müslümansız bırakma Allah'ım!\"",
+   "praySource": "Arif Nihat ASYA",
+   "verse": "\"Allah'ın mescitlerini, ancak Allah'a ve ahiret gününe inanan, namazı dosdoğru kılan, zekâtı veren ve Allah'tan başkasından korkmayan kimseler imar eder. İşte onların doğru yolu bulanlardan olmaları umulur.\"",
+   "verseSource": "(Tevbe, 9/18)"
   }
  }
 }
