@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-09": {
-   "hadith": "“Müslüman, Müslüman’ın kardeşidir, ona hainlik yapmaz, ona yalan söylemez, onu yüzüstü bırakmaz….\"",
-   "hadithSource": "(Tirmizî, \"Birr\", 18)",
-   "pray": "\"Yavrularımıza, hayırlı kısmetler, başarı, huzur, bereket ve sağlık içinde bir ömür lütfeyle! Onları her türlü kötülüklerden ve zararlı alışkanlıklardan muhafaza eyle Allah'ım.\"",
-   "praySource": "",
-   "verse": "\"Gücünüz yettiği kadar Allah'a karşı gelmekten sakının. Dinleyin, itaat edin, kendi iyiliğiniz için harcayın. Kim nefsinin cimriliğinden korunursa işte onlar kurtuluşa erenlerin ta kendileridir.\"",
-   "verseSource": "(Tegâbün, 64/16)"
-  },
   "2026-12-10": {
    "hadith": "“Müslüman, Müslümanın kardeşidir. Kusurunu açıkça söylemeden, bir Müslümanın diğerine herhangi bir ayıplı malı satması helâl değildir.”",
    "hadithSource": "(İbn Mâce, \"Ticâret\", 45)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Şüphesiz biz, ölüleri mutlaka diriltiriz. Onların yaptıklarını ve bıraktıkları eserlerini yazarız. Biz her şeyi apaçık bir kitapta (Levh-i Mahfuz'da) bir bir kaydetmişizdir.\"",
    "verseSource": "(Yâsîn, 36/12)"
+  },
+  "2026-12-16": {
+   "hadith": "“Sabahın aydınlığını var eden, geceyi dinlenme vakti yapan, güneşi ve ayı hesap vasıtası yapan Allahım! Bana borçlarımı ödemeyi ihsan eyle, benden fakirliği gider, kulağımı, gözümü ve kuvvetimi Senin yolunda kullanmayı nasip eyle.”",
+   "hadithSource": "(Malik, \"Dua\", No: 495)",
+   "pray": "\"Ecel şerbetini içeceğimiz son nefesimizde, Kelime-i şahadet getirerek, ruhumuzu teslim edebilmeyi, iman ve selim bir kalp ile huzuruna gelebilmeyi cümlemize nasip ve \nmüyesser eyle Allah’ım.\"",
+   "praySource": "",
+   "verse": "\"O gün kimseye, hiç mi hiç zulmedilmez. Size ancak işlemekte olduğunuz şeylerin karşılığı verilir.\"",
+   "verseSource": "(Yâsîn, 36/54)"
   }
  }
 }
