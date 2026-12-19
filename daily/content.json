@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-13": {
-   "hadith": "“Nerede olursan ol, Allah’a karşı sorumluluk bilinciyle yaşa! Kötülüğün peşine hemen onu yok edecek bir iyilik yap! İnsanlara güzel ahlakla muamele et!”",
-   "hadithSource": "(Tirmizî, “Birr”, 55;  Darimî, “Rikak”, 74)",
-   "pray": "\"Zalimlerin baskı ve zulmünden, hâinlerin hile ve hıyanetinden, kıskançların hasedinden bizleri muhafaza eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Allah mü'min erkeklere ve mü'min kadınlara, ebedi olarak kalacakları, içinden ırmaklar akan cennetler ve Adn cennetlerinde çok güzel köşkler vadetti. Allah'ın rızası ise, bunların hepsinden daha büyüktür. İşte bu büyük başarıdır.\"",
-   "verseSource": "(Tevbe, 9/72)"
-  },
   "2026-12-14": {
    "hadith": "“Ölülerinizin iyiliklerini anın, kötülüklerini dillendirmekten kaçının.”",
    "hadithSource": "(Ebû Dâvûd, \"Edeb\", 42; Tirmizî, \"Cenaiz\", 33)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "“Bu Kur’an, Allah’tan başkası tarafından ortaya konacak bir (söz) değildir. Ancak kendinden önceki (vahyin) doğrulanması ve Kitab’ın açıklanmasıdır. Onda hiçbir şüphe yoktur ve âlemlerin Rabb’inden gelmiştir.”",
    "verseSource": "(Yûnus, 10/37)"
+  },
+  "2026-12-20": {
+   "hadith": "“Sevabı en çabuk olan taat, yakın akrabaları gözetmektir.”",
+   "hadithSource": "(İbn Mâce, “Zühd” , 23)",
+   "pray": "\"Allah'ım selâm sensin. Selâmet ve esenlik sendendir. Ey azamet ve kerem sahibi Allahım, sen hayır ve bereketi çok olansın.”",
+   "praySource": "(Müslim, \"Mesâcid\", 135, 136)",
+   "verse": "\"Şüphesiz gece ve gündüzün ardarda değişmesinde, Allah'ın göklerde ve yeryüzünde yarattığı şeylerde, Allah'a karşı gelmekten sakınan bir toplum için pek çok deliller vardır.\"",
+   "verseSource": "(Yûnus, 10/6)"
   }
  }
 }
