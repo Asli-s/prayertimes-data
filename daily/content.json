@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-15": {
-   "hadith": "“Rahim (akrabalık), Allah’ın rahmetinin eserlerindendir. Kim bu bağı koparmazsa, Allah ona merhamet eder. Kim onu koparırsa, Allah’da ondan ihsan ve rahmetini keser.”",
-   "hadithSource": "(Buhârî, \"Edeb\",13)",
-   "pray": "\"Dünya ve ahretimizi ma’mur eyle. Bizleri sağlık ve âfiyette dâim eyle Allah'ım.\"",
-   "praySource": "",
-   "verse": "\"Şüphesiz biz, ölüleri mutlaka diriltiriz. Onların yaptıklarını ve bıraktıkları eserlerini yazarız. Biz her şeyi apaçık bir kitapta (Levh-i Mahfuz'da) bir bir kaydetmişizdir.\"",
-   "verseSource": "(Yâsîn, 36/12)"
-  },
   "2026-12-16": {
    "hadith": "“Sabahın aydınlığını var eden, geceyi dinlenme vakti yapan, güneşi ve ayı hesap vasıtası yapan Allahım! Bana borçlarımı ödemeyi ihsan eyle, benden fakirliği gider, kulağımı, gözümü ve kuvvetimi Senin yolunda kullanmayı nasip eyle.”",
    "hadithSource": "(Malik, \"Dua\", No: 495)",
@@ -55,6 +47,14 @@
    "praySource": "(Ebû Dâvûd, \"Tıb\", 24)",
    "verse": "\"Bilesiniz ki, Allah'ın dostlarına hiçbir korku yoktur. Onlar üzülmeyeceklerdir de. Onlar iman etmiş ve Allah'a karşı gelmekten sakınmış olanlardır.\"",
    "verseSource": "(Yûnus, 10/62-63)"
+  },
+  "2026-12-22": {
+   "hadith": "“Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.\"",
+   "hadithSource": "(Müslim, “Îmân”, 168; Tirmizî, “Birr”,79)",
+   "pray": "\"Allah'ım! Beni nimetlerinin ve cennetlerinin güzel kokularından mahrum etme.\"",
+   "praySource": "",
+   "verse": "\"Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.\"",
+   "verseSource": "(Yûnus, 10/7-8)"
   }
  }
 }
