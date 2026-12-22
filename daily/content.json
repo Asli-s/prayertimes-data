@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-16": {
-   "hadith": "“Sabahın aydınlığını var eden, geceyi dinlenme vakti yapan, güneşi ve ayı hesap vasıtası yapan Allahım! Bana borçlarımı ödemeyi ihsan eyle, benden fakirliği gider, kulağımı, gözümü ve kuvvetimi Senin yolunda kullanmayı nasip eyle.”",
-   "hadithSource": "(Malik, \"Dua\", No: 495)",
-   "pray": "\"Ecel şerbetini içeceğimiz son nefesimizde, Kelime-i şahadet getirerek, ruhumuzu teslim edebilmeyi, iman ve selim bir kalp ile huzuruna gelebilmeyi cümlemize nasip ve \nmüyesser eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"O gün kimseye, hiç mi hiç zulmedilmez. Size ancak işlemekte olduğunuz şeylerin karşılığı verilir.\"",
-   "verseSource": "(Yâsîn, 36/54)"
-  },
   "2026-12-17": {
    "hadith": "“Sabır, musibetle karşılaştığın ilk anda tahammül edebilmektir.”",
    "hadithSource": "(Buhârî, “Cenâiz”, 32)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "\"Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.\"",
    "verseSource": "(Yûnus, 10/7-8)"
+  },
+  "2026-12-23": {
+   "hadith": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi derece daha faziletlidir.”\t(Buharî, “Ezân”, 30; Müslim, “Mesâcid”, 249)\tAllah’ım! Günahlarımızı, yaptığımız haksızlıkları, saçmalıklarımızı, bilerek ve ciddi olarak yaptıklarımızıbağışla, bunların hepsi bizde mevcuttur.\"",
+   "hadithSource": "(Hâkim, \"De’avât\",No:1916)",
+   "pray": "",
+   "praySource": "",
+   "verse": "“Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.”",
+   "verseSource": "(En’âm, 6/155)"
   }
  }
 }
