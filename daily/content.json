@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-17": {
-   "hadith": "“Sabır, musibetle karşılaştığın ilk anda tahammül edebilmektir.”",
-   "hadithSource": "(Buhârî, “Cenâiz”, 32)",
-   "pray": "\"Bizleri ağlatanlardan değil, gözyaşlarını silenlerden eyle eyle Allah’ım, bizleri yaralayanlardan değil, yaralara merhem olanlardan eyle Allah’ım.\"",
-   "praySource": "",
-   "verse": "\"Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir! Siz yalnız O'na döndürüleceksiniz.\"",
-   "verseSource": "(Yâsîn, 36/83)"
-  },
   "2026-12-18": {
    "hadith": "“Sana şüphe veren şeyi terk et, emin olduğun şeye ulaşıncaya kadar git. Zira doğruluk kalbin mutmain olmasıdır, yalan ise insanın kalbinde kuşku uyanmasıdır.”",
    "hadithSource": "(Tirmizî, “Kıyâme”, 61; Nesaî, “Eşribe”, 50)",
@@ -55,6 +47,14 @@
    "praySource": "",
    "verse": "“Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.”",
    "verseSource": "(En’âm, 6/155)"
+  },
+  "2026-12-24": {
+   "hadith": "“Şu üç özellik kimde bulunursa imanın zevkini tadar: Allah ve Rasulünü, herkesten ve her şeyden fazla sevmek, sevdiği kişiyi sırf Allah için sevmek, nasıl ateşe atılmak istemezse, küfre dönüşü de o kadar istememek.”",
+   "hadithSource": "(Buhari, \"Îmân\", 8)",
+   "pray": "\"Allah'ım! Sen borcu giderir, günahı kaldırırsın. Allâhım senin ordun mağlub edilemez, va'dine muhalefet edilemez. Servet sahibine serveti fayda etmez, servet sendendir.\"",
+   "praySource": "(Ebû Dâvûd, \"Edeb\", 98)",
+   "verse": "\"Ben cinleri ve insanları, ancak bana kulluk etsinler diye yarattım.\"",
+   "verseSource": "(Zâriyat, 51/56)"
   }
  }
 }
