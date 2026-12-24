@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-18": {
-   "hadith": "“Sana şüphe veren şeyi terk et, emin olduğun şeye ulaşıncaya kadar git. Zira doğruluk kalbin mutmain olmasıdır, yalan ise insanın kalbinde kuşku uyanmasıdır.”",
-   "hadithSource": "(Tirmizî, “Kıyâme”, 61; Nesaî, “Eşribe”, 50)",
-   "pray": "\"\"Allah'ım! Alaca hastalığından, delilikten, cüzzam hastalığından ve her türlü kötü hastalıklardan Sana sığınırım.\"",
-   "praySource": "(Ebû Dâvûd, \"Salât\", 367)",
-   "verse": "\"...İnsana bir sıkıntı dokundu mu, gerek yan üstü yatarken, gerek otururken, gerekse ayakta iken (her hâlinde bu sıkıntıdan kurtulmak için) bize dua eder. Ama biz onun bu sıkıntısını ondan kaldırdık mı, sanki kendisine dokunan bir sıkıntı için bize hiç yalvarmamış gibi geçer gider...\"",
-   "verseSource": "(Yûnus, 10/12)"
-  },
   "2026-12-19": {
    "hadith": "“Seninle ilgisini kesenden sen ilgini kesme! Sana vermeyene sen ver! Sana kötülük edeni sen bağışla!”",
    "hadithSource": "(Ahmed b. Hanbel, Müsned, IV/148, 158)",
@@ -55,6 +47,14 @@
    "praySource": "(Ebû Dâvûd, \"Edeb\", 98)",
    "verse": "\"Ben cinleri ve insanları, ancak bana kulluk etsinler diye yarattım.\"",
    "verseSource": "(Zâriyat, 51/56)"
+  },
+  "2026-12-25": {
+   "hadith": "“Şüpheli şeyleri bırak, şüphe vermeyen şeylere yönel. Zira doğruluk, gönle huzur, yalan ise kuşku verir.”",
+   "hadithSource": "(Tirmizî, “Kıyâmet”, 60)",
+   "pray": "\"Bedenime afiyet veren, ruhumu bana iade eden ve bana kendisini zikretme imkânı veren Allah’a hamd olsun”",
+   "praySource": "(Tirmizî, \"Daavât\", 20)",
+   "verse": "\"Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.\"",
+   "verseSource": "(Zuhrûf, 43/62)"
   }
  }
 }
