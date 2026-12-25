@@ -1,13 +1,5 @@
 {
  "days": {
-  "2026-12-19": {
-   "hadith": "“Seninle ilgisini kesenden sen ilgini kesme! Sana vermeyene sen ver! Sana kötülük edeni sen bağışla!”",
-   "hadithSource": "(Ahmed b. Hanbel, Müsned, IV/148, 158)",
-   "pray": "\"Allah’ım! Bizi Kur’ân süsü ile süsle. Kur’ân ile bize lütfet! Kur’ân ile bizi şereflendir. Kur’ân elbisesini bize giydir. Kur’ân hürmetine bizi cennetine koy.\n Kur’ân hürmetine dünyadaki belalardan ve âhiret azabından bizi koru.",
-   "praySource": "",
-   "verse": "“Bu Kur’an, Allah’tan başkası tarafından ortaya konacak bir (söz) değildir. Ancak kendinden önceki (vahyin) doğrulanması ve Kitab’ın açıklanmasıdır. Onda hiçbir şüphe yoktur ve âlemlerin Rabb’inden gelmiştir.”",
-   "verseSource": "(Yûnus, 10/37)"
-  },
   "2026-12-20": {
    "hadith": "“Sevabı en çabuk olan taat, yakın akrabaları gözetmektir.”",
    "hadithSource": "(İbn Mâce, “Zühd” , 23)",
@@ -55,6 +47,14 @@
    "praySource": "(Tirmizî, \"Daavât\", 20)",
    "verse": "\"Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.\"",
    "verseSource": "(Zuhrûf, 43/62)"
+  },
+  "2026-12-26": {
+   "hadith": "“Şüphesiz, sizin kanlarınız ve mallarınız; bu gününüzün, bu ayınızın ve bu beldenizin haram olduğu gibi birbirinize haramdır.\"",
+   "hadithSource": "(Buhârî, \"İlim\", 37; \"Hacc\", 132)",
+   "pray": "\"Gönlümüzü nazargahın kıl Rabbbimiz! Gönlümüzü kıbleden ayırma! Gönlümüzü Kabe'den ayırma!\"",
+   "praySource": "",
+   "verse": "\"...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.\"",
+   "verseSource": "(Zümer, 39/10)"
   }
  }
 }
